@@ -1,4 +1,4 @@
-#### [Functions:](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki)
+#### [Functions:](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/Functions)
 * [fn_actionSling](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_actionSling)  
 * [fn_actionUnSling](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_actionUnSling)  
 * [fn_addHelmetToWhitelist](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_addHelmetToWhitelist)  
