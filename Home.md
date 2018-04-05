@@ -4,4 +4,4 @@ Check out [this page](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/Fun
   
   
 # Adding a Helmet to the Whitelist
-Check out [this page](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/Functions) for an detailed explanation on the different ways, to add headgear to the whitelist. 
+Check out [this page](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/Adding-a-Headgear-to-the-Whitelist) for an detailed explanation on the different ways, to add headgear to the whitelist. 
