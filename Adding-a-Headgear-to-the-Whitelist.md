@@ -30,4 +30,4 @@ class CfgWeapons
 ```
 
 ## Adding via script
-The last option to whitelist a helmet, is by using the provided function `[GRAD_slingHelmet_fnc_addHelmetToWhitelist](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_addHelmetToWhitelist)`
+The last option to whitelist a helmet, is by using the provided function [`GRAD_slingHelmet_fnc_addHelmetToWhitelist`](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_addHelmetToWhitelist)
