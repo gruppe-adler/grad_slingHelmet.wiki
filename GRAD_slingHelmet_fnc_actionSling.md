@@ -1,5 +1,5 @@
 ### Description:
-Let given unit perform the sling-action.
+Lets given unit perform the sling-action.
 
 ### Arguments:
 **0:** Unit _\<OBJECT\>_   
