@@ -1,0 +1,48 @@
+<!-- Hier kommt ein Bild hin -->
+
+<p align="center">
+    <a href="https://github.com/gruppe-adler/grad_trenches/releases/latest">
+        <img src="https://img.shields.io/github/release/DerZade/GruppeAdlerSlingHelmet.svg?style=flat-square" alt="GRAD Trenches Version">
+    </a>
+    <a href="https://github.com/gruppe-adler/grad_trenches/issues">
+        <img src="https://img.shields.io/github/issues-raw/DerZade/GruppeAdlerSlingHelmet.svg?style=flat-square&label=Issues" alt="GRAD Trenches Issues">
+    </a>
+    <a href="https://github.com/gruppe-adler/grad_trenches/releases">
+        <img src="https://img.shields.io/github/downloads/DerZade/GruppeAdlerSlingHelmet/total.svg?style=flat-square&label=Downloads" alt="GRAD Trenches Downloads">
+    </a>
+    <a href="http://steamcommunity.com/sharedfiles/filedetails/?id=1224892496">
+        <img src="https://img.shields.io/badge/Steam-Workshop-1B2838.svg?style=flat-square" alt="Steam Workshop">
+    </a>
+    <a href="https://forums.bistudio.com/forums/topic/212208-grad-trenches/">
+        <img src="https://img.shields.io/badge/BIF-Thread-lightgrey.svg?style=flat-square" alt="BIF Thread">
+    </a>
+</p>
+
+<p align="center">
+    <sup><strong>Visit Gruppe Adler on <a href="https://www.gruppe-adler.de/">our Website</a> | <a
+    href="https://www.youtube.com/user/gruppeadler">YouTube</a> | <a href="https://twitter.com/Gruppe_Adler">Twitter</a></strong></sup>
+</p>
+
+GruppeAdlerSlingHelmet is a mod, which adds the functionality of carrying an extra helmet on your belt.
+
+## Features
+- Sling your helmet to your belt to make space for other headgear in the calm moments of the game
+- Implementation through ACE-SelfInteractionMenu
+- Full multiplayer compatibility (incl. JIP)
+- Zeus compatibility
+- Function to add your own helmets to the whitelist
+
+## Supported Mods
+- Vanilla
+- Project Opfor
+- RHS
+
+Only viable Helmets are supported
+
+## Dependencies:
+- ACE3: http://www.ace3mod.com
+
+## Downloads
+Github: https://github.com/DerZade/GruppeAdlerSlingHelmet
+
+Documentation: https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki
