@@ -34,6 +34,7 @@ GruppeAdlerSlingHelmet is a mod, which adds the functionality of slinging your h
 
 ## Supported Mods
 - [Vanilla](https://arma3.com/)
+- [3CB BAF Equipment](https://3cbmod.wordpress.com/released-mods/3cb-baf-equipment/)
 - [SMA](http://smaproject.com/) (partially)
 - [ARC GER](https://forums.bohemia.net/forums/topic/157621-arc-nato-offensive-mods-units-vehicles/)
 - [Project Opfor](https://forums.bohemia.net/forums/topic/193185-project-opfor/)
