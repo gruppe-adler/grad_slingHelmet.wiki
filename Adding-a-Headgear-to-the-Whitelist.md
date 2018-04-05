@@ -28,3 +28,5 @@ class CfgWeapons
     [...]
 };
 ```
+
+## Adding via script
