@@ -1,5 +1,5 @@
 ## Whitelist? What Whitelist?
-GruppeAdlerSlingHelmet implements a "Whitelist" for supported headgear, to make sure the attachment of the slung helmet doesn't look odd.
+GruppeAdlerSlingHelmet implements a "Whitelist" for supported headgear, to make sure the attachment of the slung helmet doesn't look odd. We can't possibly add every helmet of every Arma 3 mod by ourselves so we provided three different ways to whitelist headgear.
 
 ## Adding to the whitelist included in the mod
 Of course you can add your classnames directly to our included list of supported helmets. This will ensure that everyone who has GruppeAdlerSlingHelmet loaded can sling those helmets, without any further scripting in the mission. This is really handy for mod creators who want to ensure compatibility, or if you find a helmet, that you think we overlooked and should be able to be slung.  
