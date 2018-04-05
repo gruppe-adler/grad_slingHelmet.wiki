@@ -48,6 +48,6 @@ Only viable Helmets are supported.
 - [ACE3](http://www.ace3mod.com)
 
 ## Downloads
-Github: https://github.com/DerZade/GruppeAdlerSlingHelmet/releases  
+*Github:* https://github.com/DerZade/GruppeAdlerSlingHelmet/releases  
 
-Documentation: https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki
+*Documentation:* https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki
