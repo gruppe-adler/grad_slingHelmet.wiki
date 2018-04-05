@@ -33,9 +33,11 @@ GruppeAdlerSlingHelmet is a mod, which adds the functionality of carrying an ext
 - Function to add your own helmets to the whitelist
 
 ## Supported Mods
-- Vanilla
-- Project Opfor
-- RHS
+- [Vanilla](https://arma3.com/)
+- [SMA](http://smaproject.com/) (partially)
+- [ARC GER](https://forums.bohemia.net/forums/topic/157621-arc-nato-offensive-mods-units-vehicles/)
+- [Project Opfor](https://forums.bohemia.net/forums/topic/193185-project-opfor/)
+- [RHS](http://www.rhsmods.org)
 
 Only viable Helmets are supported.  
 [List of all supported helmets.](https://github.com/DerZade/GruppeAdlerSlingHelmet/blob/master/addons/GRAD_slingHelmet/allowedHeadgear.hpp)  
