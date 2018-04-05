@@ -1,0 +1,8 @@
+#### [Functions:](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki)
+* [fn_actionSling](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_actionSling)  
+* [fn_actionUnSling](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_actionUnSling)  
+* [fn_addHelmetToWhitelist](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_addHelmetToWhitelist)  
+* [fn_addSlungHelmet](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_addSlungHelmet)  
+* [fn_canSlingHelmet](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_canSlingHelmet)  
+* [fn_getSlungHelmet](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_getSlungHelmet)  
+* [fn_removeSlungHelmet](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_removeSlungHelmet)  
