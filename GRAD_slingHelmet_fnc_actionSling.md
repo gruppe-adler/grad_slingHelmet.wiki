@@ -1,5 +1,5 @@
 ### Description:
-Lets given unit perform the sling-action.
+Lets given unit perform the sling-action. So it slings the current headgear.
 
 ### Arguments:
 **0:** Unit _\<OBJECT\>_   
