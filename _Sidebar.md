@@ -6,3 +6,5 @@
 * [fn_canSlingHelmet](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_canSlingHelmet)  
 * [fn_getSlungHelmet](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_getSlungHelmet)  
 * [fn_removeSlungHelmet](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/GRAD_slingHelmet_fnc_removeSlungHelmet)  
+
+#### [Adding a Helmet to the Whitelist](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/Adding-a-Headgear-to-the-Whitelist)
