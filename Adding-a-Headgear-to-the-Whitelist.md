@@ -1,7 +1,7 @@
 ## Whitelist? What Whitelist?
 GruppeAdlerSlingHelmet implements a "Whitelist" for supported headgear, to make sure the attachment of the slung helmet doesn't look odd.
 
-## Adding to the whitelist including in the mod
+## Adding to the whitelist included in the mod
 Of course you can add your classnames directly to our included list of supported helmets. This will ensure that everyone who has GruppeAdlerSlingHelmet loaded can sling those helmets, without any further scripting in the mission. This is really handy for mod creators who want to ensure compatibility, or if you find a helmet, that you think we overlooked and should be able to be slung.  
 
 A list of all currently supported helmets can be found [here](https://github.com/DerZade/GruppeAdlerSlingHelmet/blob/master/addons/GRAD_slingHelmet/allowedHeadgear.hpp).  
@@ -11,4 +11,20 @@ If you want to save us work and time you can just open a pull request where you 
 "classname1",
 "classname2",
 "classname3",
+```
+
+## Adding via config entry
+Another method mod creators can use to whitelist their headgear is, by adding the `grad_slingHelmet_allow=true;` entry in the config of the helmet. 
+```cpp
+class CfgWeapons
+{
+    [...]
+    class headgear
+    {
+        [...]
+        grad_slingHelmet_allow = true;
+        [...]
+    };
+    [...]
+};
 ```
