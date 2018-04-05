@@ -30,7 +30,7 @@ GruppeAdlerSlingHelmet is a mod, which adds the functionality of slinging your h
 - Implementation through ACE-SelfInteractionMenu
 - Full multiplayer compatibility (incl. JIP)
 - Zeus compatibility
-- Function to add your own helmets to the whitelist
+- Function to add your own helmets to the whitelist ([Docs](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki))
 
 ## Supported Mods
 - [Vanilla](https://arma3.com/)
