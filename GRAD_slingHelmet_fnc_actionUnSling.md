@@ -1,5 +1,5 @@
 ### Description:
-Let given unit perform the unSling-action.
+Lets given unit perform the unSling-action.
 
 ### Arguments:
 **0:** Unit _\<OBJECT\>_   
