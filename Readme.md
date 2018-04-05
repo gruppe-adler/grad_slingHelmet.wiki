@@ -37,7 +37,9 @@ GruppeAdlerSlingHelmet is a mod, which adds the functionality of carrying an ext
 - Project Opfor
 - RHS
 
-Only viable Helmets are supported
+Only viable Helmets are supported.  
+[List of all supported helmets.](https://github.com/DerZade/GruppeAdlerSlingHelmet/blob/master/addons/GRAD_slingHelmet/allowedHeadgear.hpp)  
+[To add your own helemts to the whitelist see:](https://dev.gruppe-adler.de/404)
 
 ## Dependencies:
 - ACE3: http://www.ace3mod.com
