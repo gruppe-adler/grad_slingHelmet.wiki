@@ -23,10 +23,10 @@
     href="https://www.youtube.com/user/gruppeadler">YouTube</a> | <a href="https://twitter.com/Gruppe_Adler">Twitter</a></strong></sup>
 </p>
 
-GruppeAdlerSlingHelmet is a mod, which adds the functionality of carrying an extra helmet on your belt.
+GruppeAdlerSlingHelmet is a mod, which adds the functionality of slinging your helmet onto your belt to make space for other (decorative) headwear on your head.
 
 ## Features
-- Sling your helmet to your belt to make space for other headgear in the calm moments of the game
+- Sling your helmet to your belt.
 - Implementation through ACE-SelfInteractionMenu
 - Full multiplayer compatibility (incl. JIP)
 - Zeus compatibility
