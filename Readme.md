@@ -41,7 +41,7 @@ GruppeAdlerSlingHelmet is a mod, which adds the functionality of carrying an ext
 
 Only viable Helmets are supported.  
 [List of all supported helmets.](https://github.com/DerZade/GruppeAdlerSlingHelmet/blob/master/addons/GRAD_slingHelmet/allowedHeadgear.hpp)  
-[How to add your own helets to the whitelist.](https://dev.gruppe-adler.de/404)
+[How to add your own helmets to the whitelist.](https://dev.gruppe-adler.de/404)
 
 ## Dependencies:
 - ACE3: http://www.ace3mod.com
