@@ -45,9 +45,9 @@ Only viable Helmets are supported.
 [How to add your own helmets to the whitelist.](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/Adding-a-Headgear-to-the-Whitelist)
 
 ## Dependencies:
-- ACE3: http://www.ace3mod.com
+- [ACE3](http://www.ace3mod.com)
 
 ## Downloads
-Github: https://github.com/DerZade/GruppeAdlerSlingHelmet
+Github: https://github.com/DerZade/GruppeAdlerSlingHelmet/releases  
 
 Documentation: https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki
