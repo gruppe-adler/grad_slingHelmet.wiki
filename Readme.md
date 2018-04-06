@@ -49,7 +49,9 @@ If you find any helmets which you think should be supported, feel free to open a
 ## Dependencies:
 - [ACE3](http://www.ace3mod.com)
 ## License
-//STILL MISSING  
+This project is licensed under GPLv2.
+We kindly request to not upload this mod to Armaholic or other mirrors for Arma 3 mods.
+Plus, we ask you to not create mirrors in Steam Workshop. 
 
 ## Downloads
 #### GitHub 
