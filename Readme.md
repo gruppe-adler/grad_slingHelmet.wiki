@@ -10,7 +10,7 @@
     <a href="https://github.com/DerZade/GRAD_SlingHelmet/releases">
         <img src="https://img.shields.io/github/downloads/DerZade/GRAD_SlingHelmet/total.svg?style=flat-square&label=Downloads" alt="GitHub Releases">
     </a>
-    <a href="#">
+    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1354112941">
         <img src="https://img.shields.io/badge/Steam-Workshop-1B2838.svg?style=flat-square" alt="Steam Workshop">
     </a>
     <a href="#">
@@ -56,7 +56,7 @@ If you find any helmets which you think should be supported, feel free to open a
 Downloads can be found under [Releases](https://github.com/DerZade/GRAD_SlingHelmet/releases).  
 
 #### Steam Workshop
-Subscribe to GRAD_SlingHelmet on [Steam Workshop]() and automatically get the latest releases.
+Subscribe to GRAD_SlingHelmet on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1354112941) and automatically get the latest releases.
 
 ## Documentation  
 You can check out the full documentation in our [GitHub Wiki](https://github.com/DerZade/GRAD_SlingHelmet/wiki).
