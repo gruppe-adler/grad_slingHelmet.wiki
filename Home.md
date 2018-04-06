@@ -1,5 +1,5 @@
 ## Functions
-Check out [this page](/wiki/Functions) for a overview of all functions.
+Check out [this page](wiki/Functions) for a overview of all functions.
   
   
   
