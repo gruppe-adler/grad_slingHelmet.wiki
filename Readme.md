@@ -49,6 +49,8 @@ Only viable Helmets are supported.
 
 ## Dependencies:
 - [ACE3](http://www.ace3mod.com)
+## License
+//STILL MISSING  
 
 ## Downloads
 ### GitHub 
@@ -59,3 +61,5 @@ Subscribe to GRAD Trenches on [Steam Workshop]() and automatically get the lates
 
 ## Documentation  
 You can check out the full documentation in our [GitHub Wiki](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki).
+
+## More images
