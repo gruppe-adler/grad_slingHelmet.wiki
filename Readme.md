@@ -1,14 +1,14 @@
 //BILD 
 
 <p align="center">
-    <a href="https://github.com/DerZade/GruppeAdlerSlingHelmet/releases/latest">
-        <img src="https://img.shields.io/github/release/DerZade/GruppeAdlerSlingHelmet.svg?style=flat-square" alt="Version">
+    <a href="https://github.com/DerZade/GRAD_SlingHelmet/releases/latest">
+        <img src="https://img.shields.io/github/release/DerZade/GRAD_SlingHelmet.svg?style=flat-square" alt="Version">
     </a>
-    <a href="https://github.com/DerZade/GruppeAdlerSlingHelmet/issues">
-        <img src="https://img.shields.io/github/issues-raw/DerZade/GruppeAdlerSlingHelmet.svg?style=flat-square&label=Issues" alt="Issues">
+    <a href="https://github.com/DerZade/GRAD_SlingHelmet/issues">
+        <img src="https://img.shields.io/github/issues-raw/DerZade/GRAD_SlingHelmet.svg?style=flat-square&label=Issues" alt="Issues">
     </a>
-    <a href="https://github.com/DerZade/GruppeAdlerSlingHelmet/releases">
-        <img src="https://img.shields.io/github/downloads/DerZade/GruppeAdlerSlingHelmet/total.svg?style=flat-square&label=Downloads" alt="GitHub Releases">
+    <a href="https://github.com/DerZade/GRAD_SlingHelmet/releases">
+        <img src="https://img.shields.io/github/downloads/DerZade/GRAD_SlingHelmet/total.svg?style=flat-square&label=Downloads" alt="GitHub Releases">
     </a>
     <a href="#">
         <img src="https://img.shields.io/badge/Steam-Workshop-1B2838.svg?style=flat-square" alt="Steam Workshop">
@@ -16,7 +16,7 @@
     <a href="#">
         <img src="https://img.shields.io/badge/BIF-Thread-lightgrey.svg?style=flat-square" alt="BIF Thread">
     </a>
-    <a href="https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki">
+    <a href="https://github.com/DerZade/GRAD_SlingHelmet/wiki">
         <img src="https://img.shields.io/badge/GitHub-Wiki-d26911.svg?style=flat-square" alt="Wiki">
     </a>
 </p>
@@ -26,14 +26,14 @@
     href="https://www.youtube.com/user/gruppeadler">YouTube</a> | <a href="https://twitter.com/Gruppe_Adler">Twitter</a></strong></sup>
 </p>
 
-GruppeAdlerSlingHelmet is a mod, which adds the functionality of slinging your helmet onto your belt to make space for other (decorative) headwear on your head.
+GRAD_SlingHelmet is a mod for Arma 3, which adds the functionality of slinging your helmet onto your belt to make space for other (decorative) headwear on your head.
 
 ## Features
 - Sling your helmet to your belt.
 - Implementation through ACE-SelfInteractionMenu
 - Full multiplayer compatibility (incl. JIP)
 - Zeus compatibility
-- Function to add your own helmets to the whitelist ([Docs](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki))
+- Function to add your own helmets to the whitelist ([Docs](https://github.com/DerZade/GRAD_SlingHelmet/wiki))
 
 ## Supported Mods
 - [Vanilla](https://arma3.com/)
@@ -43,8 +43,8 @@ GruppeAdlerSlingHelmet is a mod, which adds the functionality of slinging your h
 - [Project Opfor](https://forums.bohemia.net/forums/topic/193185-project-opfor/)
 - [RHS](http://www.rhsmods.org)
 
-Only viable Helmets are supported.  You can find a [full list of supported helmets here](https://github.com/DerZade/GruppeAdlerSlingHelmet/blob/master/addons/GRAD_slingHelmet/allowedHeadgear.hpp).  
-If you find any helmets which you think should be supported, feel free to open a pull request or contact us. Further information, on how to do that, can be found [on the corresponding wiki page](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/Adding-a-Headgear-to-the-Whitelist).
+Only viable Helmets are supported.  You can find a [full list of supported helmets here](https://github.com/DerZade/GRAD_SlingHelmet/blob/master/addons/GRAD_slingHelmet/allowedHeadgear.hpp).  
+If you find any helmets which you think should be supported, feel free to open a pull request or contact us. Further information, on how to do that, can be found [on the corresponding wiki page](https://github.com/DerZade/GRAD_SlingHelmet/wiki/Adding-a-Headgear-to-the-Whitelist).
 
 ## Dependencies:
 - [ACE3](http://www.ace3mod.com)
@@ -53,13 +53,13 @@ If you find any helmets which you think should be supported, feel free to open a
 
 ## Downloads
 #### GitHub 
-Downloads can be found under [Releases](https://github.com/DerZade/GruppeAdlerSlingHelmet/releases).  
+Downloads can be found under [Releases](https://github.com/DerZade/GRAD_SlingHelmet/releases).  
 
 #### Steam Workshop
-Subscribe to GruppeAdlerSlingHelmet on [Steam Workshop]() and automatically get the latest releases.
+Subscribe to GRAD_SlingHelmet on [Steam Workshop]() and automatically get the latest releases.
 
 ## Documentation  
-You can check out the full documentation in our [GitHub Wiki](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki).
+You can check out the full documentation in our [GitHub Wiki](https://github.com/DerZade/GRAD_SlingHelmet/wiki).
 
 ## More images
 ![](https://i.imgur.com/r7UhFSu.jpg)
