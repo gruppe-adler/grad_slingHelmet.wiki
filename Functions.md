@@ -1,4 +1,4 @@
-+ **[GRAD_slingHelmet_fnc_actionSling](wiki/GRAD_slingHelmet_fnc_actionSling)**  
++ **[GRAD_slingHelmet_fnc_actionSling](GRAD_slingHelmet_fnc_actionSling)**  
 Lets given unit perform the sling-action.  
 
 + **[GRAD_slingHelmet_fnc_actionUnSling](wiki/GRAD_slingHelmet_fnc_actionUnSling)**  
