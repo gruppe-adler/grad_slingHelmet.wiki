@@ -26,7 +26,7 @@
     href="https://www.youtube.com/user/gruppeadler">YouTube</a> | <a href="https://twitter.com/Gruppe_Adler">Twitter</a></strong></sup>
 </p>
 
-GRAD_SlingHelmet is a mod for Arma 3, which adds the functionality of slinging your helmet onto your belt to make space for other (decorative) headwear on your head.
+GRAD SlingHelmet is a mod for Arma 3, which adds the functionality of slinging your helmet onto your belt to make space for other (decorative) headwear on your head.
 
 ## Features
 - Sling your helmet to your belt.
@@ -56,7 +56,7 @@ If you find any helmets which you think should be supported, feel free to open a
 Downloads can be found under [Releases](https://github.com/DerZade/GRAD_SlingHelmet/releases).  
 
 #### Steam Workshop
-Subscribe to GRAD_SlingHelmet on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1354112941) and automatically get the latest releases.
+Subscribe to GRAD SlingHelmet on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1354112941) and automatically get the latest releases.
 
 ## Documentation  
 You can check out the full documentation in our [GitHub Wiki](https://github.com/DerZade/GRAD_SlingHelmet/wiki).
