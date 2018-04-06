@@ -1,10 +1,10 @@
 <!-- Hier kommt ein Bild hin -->
 
 <p align="center">
-    <a href="https://github.com/gruppe-adler/grad_trenches/releases/latest">
+    <a href="https://github.com/DerZade/GruppeAdlerSlingHelmet/releases/latest">
         <img src="https://img.shields.io/github/release/DerZade/GruppeAdlerSlingHelmet.svg?style=flat-square" alt="GRAD Trenches Version">
     </a>
-    <a href="https://github.com/gruppe-adler/grad_trenches/issues">
+    <a href="https://github.com/DerZade/GruppeAdlerSlingHelmet/issues">
         <img src="https://img.shields.io/github/issues-raw/DerZade/GruppeAdlerSlingHelmet.svg?style=flat-square&label=Issues" alt="GRAD Trenches Issues">
     </a>
     <a href="https://github.com/DerZade/GruppeAdlerSlingHelmet/releases">
