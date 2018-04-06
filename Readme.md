@@ -43,7 +43,7 @@ GruppeAdlerSlingHelmet is a mod, which adds the functionality of slinging your h
 - [Project Opfor](https://forums.bohemia.net/forums/topic/193185-project-opfor/)
 - [RHS](http://www.rhsmods.org)
 
-Only viable Helmets are supported.  You can find a full list of supported helmets [here](https://github.com/DerZade/GruppeAdlerSlingHelmet/blob/master/addons/GRAD_slingHelmet/allowedHeadgear.hpp)  
+Only viable Helmets are supported.  You can find a [full list of supported helmets here].(https://github.com/DerZade/GruppeAdlerSlingHelmet/blob/master/addons/GRAD_slingHelmet/allowedHeadgear.hpp)  
 If you find any helmets which you think should be supported, feel free to open a pull request or contact us. Further information can be found [here](https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki/Adding-a-Headgear-to-the-Whitelist)
 
 ## Dependencies:
