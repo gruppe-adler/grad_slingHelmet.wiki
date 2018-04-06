@@ -16,6 +16,9 @@
     <a href="#">
         <img src="https://img.shields.io/badge/BIF-Thread-lightgrey.svg?style=flat-square" alt="BIF Thread">
     </a>
+    <a href="https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki">
+        <img src="https://img.shields.io/badge/GitHub-Wiki-d26911.svg?style=flat-square" alt="BIF Thread">
+    </a>
 </p>
 
 <p align="center">
