@@ -52,10 +52,10 @@ If you find any helmets which you think should be supported, feel free to open a
 //STILL MISSING  
 
 ## Downloads
-### GitHub 
+#### GitHub 
 Downloads can be found under [Releases](https://github.com/DerZade/GruppeAdlerSlingHelmet/releases).  
 
-### Steam Workshop
+#### Steam Workshop
 Subscribe to GRAD Trenches on [Steam Workshop]() and automatically get the latest releases.
 
 ## Documentation  
