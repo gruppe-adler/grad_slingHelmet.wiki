@@ -1,4 +1,4 @@
-//BILD 
+//BANNER
 
 <p align="center">
     <a href="https://github.com/DerZade/GRAD_SlingHelmet/releases/latest">
