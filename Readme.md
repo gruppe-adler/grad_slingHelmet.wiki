@@ -2,10 +2,10 @@
 
 <p align="center">
     <a href="https://github.com/DerZade/GruppeAdlerSlingHelmet/releases/latest">
-        <img src="https://img.shields.io/github/release/DerZade/GruppeAdlerSlingHelmet.svg?style=flat-square" alt="GRAD Trenches Version">
+        <img src="https://img.shields.io/github/release/DerZade/GruppeAdlerSlingHelmet.svg?style=flat-square" alt="Version">
     </a>
     <a href="https://github.com/DerZade/GruppeAdlerSlingHelmet/issues">
-        <img src="https://img.shields.io/github/issues-raw/DerZade/GruppeAdlerSlingHelmet.svg?style=flat-square&label=Issues" alt="GRAD Trenches Issues">
+        <img src="https://img.shields.io/github/issues-raw/DerZade/GruppeAdlerSlingHelmet.svg?style=flat-square&label=Issues" alt="Issues">
     </a>
     <a href="https://github.com/DerZade/GruppeAdlerSlingHelmet/releases">
         <img src="https://img.shields.io/github/downloads/DerZade/GruppeAdlerSlingHelmet/total.svg?style=flat-square&label=Downloads" alt="GitHub Releases">
@@ -17,7 +17,7 @@
         <img src="https://img.shields.io/badge/BIF-Thread-lightgrey.svg?style=flat-square" alt="BIF Thread">
     </a>
     <a href="https://github.com/DerZade/GruppeAdlerSlingHelmet/wiki">
-        <img src="https://img.shields.io/badge/GitHub-Wiki-d26911.svg?style=flat-square" alt="BIF Thread">
+        <img src="https://img.shields.io/badge/GitHub-Wiki-d26911.svg?style=flat-square" alt="Wiki">
     </a>
 </p>
 
