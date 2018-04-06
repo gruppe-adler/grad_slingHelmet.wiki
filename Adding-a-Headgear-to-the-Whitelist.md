@@ -32,9 +32,9 @@ class CfgWeapons
 ```
 
 ## Adding via script
-The last option to whitelist a helmet is by using the [provided function](wiki/GRAD_slingHelmet_fnc_addHelmetToWhitelist). This solution is intended for those mission creators who just need a specific helmet whitelisted for a specific mission. You just need to execute `GRAD_slingHelmet_fnc_addHelmetToWhitelist` on any client (it will be executed on the server and sent to every client in any case).  
+The last option to whitelist a helmet is by using the [provided function](GRAD_slingHelmet_fnc_addHelmetToWhitelist). This solution is intended for those mission creators who just need a specific helmet whitelisted for a specific mission. You just need to execute `GRAD_slingHelmet_fnc_addHelmetToWhitelist` on any client (it will be executed on the server and sent to every client in any case).  
 So you could just add the following to your `initServer.sqf` to whitelist the classname "Helmet1":
 ```sqf
 ["Helmet1"] call GRAD_slingHelmet_fnc_addHelmetToWhitelist;
 ```
-You can find further documentation for the function [here](wiki/GRAD_slingHelmet_fnc_addHelmetToWhitelist).
+You can find further documentation for the function [here](GRAD_slingHelmet_fnc_addHelmetToWhitelist).
