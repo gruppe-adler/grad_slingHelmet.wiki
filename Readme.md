@@ -38,6 +38,7 @@ GRAD SlingHelmet is a mod for Arma 3, which adds the functionality of slinging y
 - Implementation through ACE-SelfInteractionMenu
 - Full multiplayer compatibility (incl. JIP)
 - Zeus compatibility
+- Set of functions for mission/script creators
 - Function to add your own helmets to the whitelist ([Docs](https://github.com/DerZade/GRAD_SlingHelmet/wiki))
 
 ## Supported Mods
