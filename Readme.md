@@ -16,7 +16,7 @@
     <a href="#">
         <img src="https://img.shields.io/badge/BIF-Thread-lightgrey.svg?style=flat-square" alt="BIF Thread">
     </a>
-    <a href="https://github.com/gruppe-DerZade/GRAD_SlingHelmet/blob/master/LICENSE">
+    <a href="https://github.com/DerZade/GRAD_SlingHelmet/blob/master/LICENSE">
         <img src="https://img.shields.io/badge/License-GPLv2-red.svg?style=flat-square" alt="GRAD Trenches License">
     </a>
 <!--
