@@ -6,9 +6,9 @@ GRAD SlingHelmet implements a "Whitelist" for supported headgear. This way we ca
 ## Adding to the whitelist included in the mod
 Of course you can add your classnames directly to our included list of supported helmets. This will ensure that everyone who has GRAD SlingHelmet loaded can sling those helmets without any further scripting in the mission. This is really handy for mod creators who want to ensure compatibility, or if you find a helmet that you think we overlooked and should be able to be slung.  
 
-A list of all currently supported helmets can be found [here](grad_slinghelmet/addons/grad_slinghelmet/allowedHeadgear.hpp).  
+A list of all currently supported helmets can be found [here](https://github.com/DerZade/grad_slinghelmet/blob/master/addons/grad_slinghelmet/allowedHeadgear.hpp).  
   
-If you want to save us work and time you can just open a pull request where you added the classnames to the [allowedHeadgear.hpp](https://github.com/DerZade/GRAD_SlingHelmet/blob/master/addons/GRAD_slingHelmet/allowedHeadgear.hpp). If that is too much work for you or you don't know how to open a Pull request and you're to lazy to use Google, please send us the classnames in the following format. (including quotation marks and commas)
+If you want to save us work and time you can just open a pull request where you added the classnames to the [allowedHeadgear.hpp](https://github.com/DerZade/grad_slinghelmet/blob/master/addons/grad_slinghelmet/allowedHeadgear.hpp). If that is too much work for you or you don't know how to open a Pull request and you're to lazy to use Google, please send us the classnames in the following format. (including quotation marks and commas)
 ```sqf
 "classname1",
 "classname2",
