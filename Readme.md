@@ -31,7 +31,7 @@
     href="https://www.youtube.com/user/gruppeadler">YouTube</a> | <a href="https://twitter.com/Gruppe_Adler">Twitter</a></strong></sup>
 </p>
 
-Gruppe Adler SlingHelmet (GRAD SlingHelmet) is a mod for Arma 3, which adds the functionality of slinging your helmet onto your belt to make space for other (decorative) headwear on your head.
+Gruppe Adler SlingHelmet (GRAD_SlingHelmet) is a mod for Arma 3, which adds the functionality of slinging your helmet onto your belt to make space for other (decorative) headwear on your head.
 
 ## Features
 - Sling your helmet to your belt.
