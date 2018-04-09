@@ -35,7 +35,7 @@ Gruppe Adler SlingHelmet (GRAD_slingHelmet) is a mod for Arma 3, which adds the 
 
 ## Features
 - Sling your helmet to your belt.
-- Implementation through ACE SelfInteractionMenu
+- Implementation through ACE Self Interaction Menu
 - Full multiplayer compatibility (incl. JIP)
 - Zeus compatibility
 - Set of functions for mission/script creators
