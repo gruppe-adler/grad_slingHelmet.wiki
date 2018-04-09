@@ -69,8 +69,7 @@ Subscribe to GRAD SlingHelmet on [Steam Workshop](https://steamcommunity.com/sha
 ## Documentation  
 You can check out the full documentation in our [GitHub Wiki](https://github.com/DerZade/grad_slinghelmet/wiki).
 ## Video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9118lM9iQ1I" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-
+[![](https://i.imgur.com/yMesdgk.jpg)](https://youtu.be/9118lM9iQ1I)
 ## More images
 ![](https://i.imgur.com/r7UhFSu.jpg)
 ![](https://i.imgur.com/FWxBUgC.jpg)
