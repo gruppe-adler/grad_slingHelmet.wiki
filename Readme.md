@@ -1,4 +1,4 @@
-//BANNER
+![Banner](https://i.imgur.com/yMesdgk.jpg)
 
 <p align="center">
     <a href="https://github.com/DerZade/grad_slinghelmet/releases/latest">
