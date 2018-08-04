@@ -1,10 +1,10 @@
 ## Whitelist? What Whitelist?
-GRAD SlingHelmet implements a "Whitelist" for supported headgear. This way we can make sure the attachment of the slung helmet doesn't look odd. We can't possibly add every helmet of every Arma 3 mod by ourselves so we provided four different ways to whitelist headgear.
+GRAD SlingHelmet implements a "Whitelist" for supported headgear. This way we can make sure the attachment of the slung helmet doesn't look odd. We can't possibly add every helmet of every Arma 3 mod by ourselves so we provided four different ways to whitelist headgear:
 
-[Adding to the whitelist included in the mod](#adding-to-the-whitelist-included-in-the-mod)  
-[Adding via config entry](#adding-via-config-entry)  
-[Adding via script](#adding-via-script)  
-[Adding via CBA Settings](#adding-via-cba-settings)  
+1. [Adding to the whitelist included in the mod](#adding-to-the-whitelist-included-in-the-mod)  
+2. [Adding via config entry](#adding-via-config-entry)  
+3. [Adding via script](#adding-via-script)  
+4. [Adding via CBA Settings](#adding-via-cba-settings)  
 
 ## Adding to the whitelist included in the mod
 Of course you can add your classnames directly to our included list of supported helmets. This will ensure that everyone who has GRAD SlingHelmet loaded can sling those helmets without any further scripting in the mission. This is really handy for mod creators who want to ensure compatibility, or if you find a helmet that you think we overlooked and should be able to be slung.  
@@ -43,9 +43,9 @@ So you could just add the following to your `initServer.sqf` to whitelist the cl
 You can find further documentation for the function [here](GRAD_slingHelmet_fnc_addHelmetToWhitelist).
 
 ## Adding via CBA Settings
-In Version 1.1 we added functionality to add headgear to the whitelist via CBA Settings. Those can be found in your _ADDON OPTIONS_ (Addon: _"GRAD slingHelmet'_).
+In version 1.1 we added functionality to add headgear to the whitelist via CBA Settings. Those can be found in your _ADDON OPTIONS_ (Addon: _"GRAD slingHelmet'_).
 There are two settings: 
 - **Allow any headgear**: Should be self explanatory 😉 
-- **Additional whitelist**: You can add classnames of headgear with the following syntax `"Helmet1", "Helmet2"` (Simular to a normal array, but without the square brackets)
+- **Additional whitelist**: Classnames of headgear to be whitelisted. Please note the correct syntax: `"Helmet1", "Helmet2"` (Similar to a normal array, but without the square brackets. Classnames with quotation marks and separated by a comma)
   
 ![](https://i.imgur.com/aqwXgqM.png)
