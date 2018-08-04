@@ -1,7 +1,7 @@
 ## Whitelist? What Whitelist?
-GRAD SlingHelmet implements a "Whitelist" for supported headgear. This way we can make sure the attachment of the slung helmet doesn't look odd. We can't possibly add every helmet of every Arma 3 mod by ourselves so we provided three different ways to whitelist headgear.
+GRAD SlingHelmet implements a "Whitelist" for supported headgear. This way we can make sure the attachment of the slung helmet doesn't look odd. We can't possibly add every helmet of every Arma 3 mod by ourselves so we provided four different ways to whitelist headgear.
 
-
+[Adding to the whitelist included in the mod](#)
 
 ## Adding to the whitelist included in the mod
 Of course you can add your classnames directly to our included list of supported helmets. This will ensure that everyone who has GRAD SlingHelmet loaded can sling those helmets without any further scripting in the mission. This is really handy for mod creators who want to ensure compatibility, or if you find a helmet that you think we overlooked and should be able to be slung.  
@@ -32,9 +32,17 @@ class CfgWeapons
 ```
 
 ## Adding via script
-The last option to whitelist a helmet is by using the [provided function](GRAD_slingHelmet_fnc_addHelmetToWhitelist). This solution is intended for those mission creators who just need a specific helmet whitelisted for a specific mission. You just need to execute `GRAD_slingHelmet_fnc_addHelmetToWhitelist` on any client (it will be executed on the server and sent to every client in any case).  
+The third option to whitelist a helmet is by using the [provided function](GRAD_slingHelmet_fnc_addHelmetToWhitelist). This solution is intended for those mission creators who just need a specific helmet whitelisted for a specific mission. You just need to execute `GRAD_slingHelmet_fnc_addHelmetToWhitelist` on any client (it will be executed on the server and sent to every client in any case).  
 So you could just add the following to your `initServer.sqf` to whitelist the classname "Helmet1":
 ```sqf
 ["Helmet1"] call GRAD_slingHelmet_fnc_addHelmetToWhitelist;
 ```
 You can find further documentation for the function [here](GRAD_slingHelmet_fnc_addHelmetToWhitelist).
+
+## Adding via CBA Settings
+In Version 1.1 we added functionality to add headgear to the whitelist via CBA Settings. Those can be found in your _ADDON OPTIONS_ (Addon: _"GRAD slingHelmet'_).
+There are two settings: 
+- **Allow any headgear**: Should be self explanatory 😉 
+- **Additional whitelist**: You can add classnames of headgear with the following syntax `"Helmet1", "Helmet2"` (Simular to a normal array, but without the square brackets)
+  
+![](https://i.imgur.com/aqwXgqM.png)
