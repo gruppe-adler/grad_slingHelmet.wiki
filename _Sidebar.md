@@ -7,4 +7,4 @@
 * [fn_getSlungHelmet](GRAD_slingHelmet_fnc_getSlungHelmet)  
 * [fn_removeSlungHelmet](GRAD_slingHelmet_fnc_removeSlungHelmet)  
 
-#### [Adding a Helmet to the Whitelist](Adding-a-Headgear-to-the-Whitelist)
+#### [Adding a Helmet to the Whitelist](Adding-Headgear-to-the-Whitelist)
