@@ -1,5 +1,7 @@
 GRAD SlingHelmet comes with a helmet picking assistant (HelPAss in short) to help you quickly sort through the helmets included in any mod you have installed and export their classnames in a format ready to be entered into the SlingHelmet whitelist.
 
+![image](https://user-images.githubusercontent.com/25063532/195956362-f682a3ae-6bb6-496a-8496-a67278649168.png)
+
 To use the helmet picking assistant simply enter the following into the debug console and execute.
 ```sqf
 [] call grad_slingHelmet_fnc_helPAss_open
