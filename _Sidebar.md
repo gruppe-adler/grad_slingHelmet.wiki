@@ -8,3 +8,4 @@
 * [fn_removeSlungHelmet](GRAD_slingHelmet_fnc_removeSlungHelmet)  
 
 #### [Adding a Helmet to the Whitelist](Adding-Headgear-to-the-Whitelist)
+* [Helmet Picking Assistant](Helmet-Picking-Assistant)
