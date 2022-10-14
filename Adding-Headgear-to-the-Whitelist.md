@@ -7,7 +7,7 @@ GRAD SlingHelmet implements a "Whitelist" for supported headgear. This way we ca
 4. [Adding via CBA Settings](#adding-via-cba-settings) 
 
 ## Selecting helmets with HelPAss
-To sort through helmets quickly [you can use the included helmet picking assistant included in the mod.](Helmet-Picking-Assistant) 
+To sort through helmets quickly [you can use the helmet picking assistant included in the mod.](Helmet-Picking-Assistant) 
 
 ## Adding to the whitelist included in the mod
 Of course you can add your classnames directly to our included list of supported helmets. This will ensure that everyone who has GRAD SlingHelmet loaded can sling those helmets without any further scripting in the mission. **So everyone can profit from the time you spent looking for the classnames.** This is really handy for mod creators who want to ensure compatibility, or if you find a helmet that you think we overlooked and should be able to be slung.  
